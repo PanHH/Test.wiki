@@ -1,4 +1,4 @@
-English | 中文
+English | [中文](https://github.com/PanHH/Test/wiki/%E6%A6%82%E8%BF%B0)
 
 Welcome to the Test wiki!
 
