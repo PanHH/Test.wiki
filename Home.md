@@ -1,0 +1,6 @@
+#English|中文
+
+Welcome to the Test wiki!
+
+##Test
+This is just for test.
